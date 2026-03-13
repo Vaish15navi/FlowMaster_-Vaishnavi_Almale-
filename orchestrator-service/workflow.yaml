@@ -1,0 +1,4 @@
+steps:
+  - verification
+  - payment
+  - notification
